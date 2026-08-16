@@ -156,6 +156,9 @@ export function AnimatedBackground() {
             'radial-gradient(ellipse 120% 80% at 50% 0%, transparent 40%, oklch(0.12 0.03 265 / 55%) 100%)',
         }}
       />
+      
+      {/* 20% blur effect overlay over the entire animation */}
+      <div className="absolute inset-0 bg-background/20 backdrop-blur-[2px]" />
     </div>
   )
 }
